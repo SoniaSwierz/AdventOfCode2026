@@ -1,6 +1,6 @@
 ﻿using System.Text;
 
-namespace Day3 {
+namespace Day4 {
     internal class Program {
 
         public static int FindShortest(string line) {
